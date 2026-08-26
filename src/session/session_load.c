@@ -67,9 +67,9 @@
 #include "discover.h"
 #include "session.h"
 
-/* EnumWindows / GetClassNameW. A pragma rather than a CMakeLists edit, for
- * the same reason action_m4a.c links Media Foundation this way: the dependency
- * has no business being global. */
+/* EnumWindows / GetClassNameW. A pragma rather than a CMakeLists edit: this
+ * translation unit is the only thing in the product that needs user32, and
+ * the dependency has no business being global. */
 #pragma comment(lib, "user32.lib")
 
 /* One translation unit, so nothing of jsmn's reaches the link, and strict
