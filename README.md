@@ -179,6 +179,7 @@ Details and the full release checklist: [docs/licensing.md](docs/licensing.md) a
 - [Updating](docs/updating.md) — what the updater does, what it sends, how it proves a download is genuine, and how to turn it off.
 - [Building from source](docs/building.md)
 - [Licensing](docs/licensing.md)
+- [Design](docs/design.md) — the architecture and the measurements behind it.
 - [Cutting a release](docs/releasing.md) — for maintainers.
 - [Changelog](CHANGELOG.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 

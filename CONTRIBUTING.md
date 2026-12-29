@@ -25,6 +25,10 @@ in comments that explain why a piece of code is shaped the way it is. Adding a
 rule at the end is fine; inserting one in the middle silently rewrites fifty
 explanations.
 
+**"Design 6.2" in a comment means section 6.2 of
+[`docs/design.md`](docs/design.md)**, which records the architecture and the
+measurements behind it.
+
 ## Building and testing
 
 ```

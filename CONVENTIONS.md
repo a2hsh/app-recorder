@@ -1,6 +1,9 @@
 # Project conventions
 
-Read this before doing anything. These are not style preferences.
+Read this before changing anything. These are not style preferences.
+
+"Design 6.2", here and in code comments, means that section of
+[`docs/design.md`](docs/design.md).
 
 ---
 
